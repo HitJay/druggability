@@ -1,0 +1,42 @@
+[
+  {
+    "compound_chembl_id": "CHEMBL1201182",
+    "max_phase": 4,
+    "full_mwt": 1030.3,
+    "alogp": null,
+    "num_ro5_violations": null,
+    "canonical_smiles": "CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](OC(=O)C(C)(CO)CO)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C"
+  },
+  {
+    "compound_chembl_id": "CHEMBL1908360",
+    "max_phase": 4,
+    "full_mwt": 958.24,
+    "alogp": 6.2,
+    "num_ro5_violations": 3,
+    "canonical_smiles": "CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](OCCO)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C"
+  },
+  {
+    "compound_chembl_id": "CHEMBL3301668",
+    "max_phase": 4,
+    "full_mwt": 988.18,
+    "alogp": -2.5,
+    "num_ro5_violations": 3,
+    "canonical_smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@H](Cc2ccc(OC)cc2)NC(=O)CCCSC[C@@H](C(=O)N2CCC[C@H]2C(=O)N[C@@H](CC(C)C)C(=O)NCC(N)=O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(N)=O)NC1=O"
+  },
+  {
+    "compound_chembl_id": "CHEMBL2070241",
+    "max_phase": 4,
+    "full_mwt": 1025.18,
+    "alogp": null,
+    "num_ro5_violations": null,
+    "canonical_smiles": "CCCC[C@H](NC(C)=O)C(=O)N[C@H]1CC(=O)NCCCC[C@@H](C(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](Cc2c[nH]cn2)NC1=O"
+  },
+  {
+    "compound_chembl_id": "CHEMBL1680",
+    "max_phase": 4,
+    "full_mwt": 1019.26,
+    "alogp": null,
+    "num_ro5_violations": null,
+    "canonical_smiles": "C[C@@H](O)[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H](NC(=O)[C@H](N)Cc2ccccc2)CSSC[C@@H](C(=O)N[C@H](CO)[C@@H](C)O)NC1=O"
+  }
+]

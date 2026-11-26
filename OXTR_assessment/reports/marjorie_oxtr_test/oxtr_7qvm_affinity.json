@@ -1,0 +1,171 @@
+{
+  "ok": true,
+  "complex_name": "7QVM_active_complex",
+  "receptor_chain": "R",
+  "peptide_chain": "L",
+  "delta_g": -10.96,
+  "kd_molar": 9.323719980164124e-09,
+  "kd_text": "9.32 nM",
+  "total_contacts": 63,
+  "contact_breakdown": {
+    "charged_charged": 0,
+    "charged_polar": 1,
+    "charged_apolar": 12,
+    "polar_polar": 3,
+    "polar_apolar": 16,
+    "apolar_apolar": 31
+  },
+  "nis_properties": {
+    "pct_nis_apolar": 74.23,
+    "pct_nis_charged": 13.4,
+    "pct_nis_polar": 12.37
+  },
+  "hbond_count_est": 8,
+  "salt_bridge_count_est": 0,
+  "peptide_hotspots": [
+    {
+      "chain": "L",
+      "res_seq": 1,
+      "res_name": "CYS",
+      "contact_count": 6,
+      "interacting_receptor_residues": [
+        "GLN119",
+        "GLN96",
+        "LEU316",
+        "LYS116",
+        "MET315",
+        "TRP99"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 2,
+      "res_name": "TYR",
+      "contact_count": 16,
+      "interacting_receptor_residues": [
+        "ALA318",
+        "GLN119",
+        "GLN171",
+        "GLN92",
+        "GLN96",
+        "LEU316",
+        "LEU317",
+        "LEU46",
+        "LYS116",
+        "MET123",
+        "MET315",
+        "PHE175",
+        "PHE291",
+        "SER319",
+        "VAL120",
+        "VAL93"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 3,
+      "res_name": "ILE",
+      "contact_count": 9,
+      "interacting_receptor_residues": [
+        "GLN119",
+        "GLN171",
+        "GLN295",
+        "ILE201",
+        "ILE204",
+        "PHE175",
+        "PHE291",
+        "TYR200",
+        "VAL120"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 4,
+      "res_name": "GLN",
+      "contact_count": 8,
+      "interacting_receptor_residues": [
+        "GLN171",
+        "GLN295",
+        "ILE201",
+        "LYS306",
+        "MET315",
+        "PHE175",
+        "SER298",
+        "VAL299"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 5,
+      "res_name": "ASN",
+      "contact_count": 1,
+      "interacting_receptor_residues": [
+        "TRP188"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 6,
+      "res_name": "CYS",
+      "contact_count": 4,
+      "interacting_receptor_residues": [
+        "ASP100",
+        "LEU316",
+        "TRP188",
+        "TRP99"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 7,
+      "res_name": "PRO",
+      "contact_count": 5,
+      "interacting_receptor_residues": [
+        "GLU307",
+        "ILE312",
+        "LYS306",
+        "MET315",
+        "PHE311"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 8,
+      "res_name": "LEU",
+      "contact_count": 6,
+      "interacting_receptor_residues": [
+        "ASN35",
+        "GLU307",
+        "GLU42",
+        "ILE312",
+        "LEU38",
+        "LYS306"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 9,
+      "res_name": "GLY",
+      "contact_count": 4,
+      "interacting_receptor_residues": [
+        "ASP100",
+        "GLU42",
+        "ILE312",
+        "LEU316"
+      ]
+    },
+    {
+      "chain": "L",
+      "res_seq": 10,
+      "res_name": "NH2",
+      "contact_count": 4,
+      "interacting_receptor_residues": [
+        "ASP100",
+        "GLU42",
+        "ILE312",
+        "LEU316"
+      ]
+    }
+  ],
+  "error": null
+}

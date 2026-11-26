@@ -1,0 +1,10 @@
+{
+  "method": "opm_kabsch",
+  "receptor_chain": "R",
+  "matched_ca_atoms": 250,
+  "kabsch_rmsd_angstrom": 0.0005,
+  "receptor_z_min_angstrom": -27.31,
+  "receptor_z_max_angstrom": 24.25,
+  "hydrophobic_band_z_center_angstrom": -0.88,
+  "opm_half_thickness_angstrom": 15.9
+}

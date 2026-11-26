@@ -278,6 +278,45 @@ def _setup_parser() -> argparse.ArgumentParser:
     p_mj_ch.add_argument("--root", default="/dataconnector/biodata", help="biodata 根目录")
     p_mj_ch.add_argument("--json", action="store_true", help="输出 JSON")
 
+    # ── membrane-md: 跨膜蛋白显式磷脂双分子层 MD (OpenMM + Marjorie Slurm) ──
+    p_mmd = sub.add_parser(
+        "membrane-md",
+        help="跨膜蛋白显式磷脂双分子层全原子 MD (OPM/主轴对齐 + POPC/POPE 嵌膜 + MembraneBarostat + Marjorie sbatch)",
+    )
+    p_mmd.add_argument("--complex", required=True, help="跨膜受体或复合物 PDB 路径")
+    p_mmd.add_argument("--out-dir", "-o", required=True, help="轨迹与结果输出目录")
+    p_mmd.add_argument(
+        "--lipid",
+        default="POPC",
+        choices=["POPC", "POPE", "DOPC", "DMPC", "DPPC", "DLPC", "DLPE"],
+        help="磷脂双分子层类型 (默认 POPC)",
+    )
+    p_mmd.add_argument(
+        "--orient",
+        default="auto",
+        choices=["auto", "opm", "principal_axis", "none"],
+        help="跨膜 Z 轴对齐策略: auto(优先OPM后离线主轴) / opm / principal_axis / none",
+    )
+    p_mmd.add_argument("--opm-pdb-id", default=None, help="可选 4 字符 OPM 参考 PDB ID (如 7QVM)")
+    p_mmd.add_argument("--opm-pdb-path", default=None, help="可选本地 OPM 预对齐 PDB 文件路径")
+    p_mmd.add_argument("--ligand-sdf", default=None, help="可选小分子配体 SDF 路径 (OpenFF 2.1.0 参数化)")
+    p_mmd.add_argument("--rec-chain", default=None, help="主跨膜受体链 ID (默认自动识别最大蛋白链)")
+    p_mmd.add_argument("--binder-chain", default=None, help="配体/多肽链 ID (可选)")
+    p_mmd.add_argument("--padding-nm", type=float, default=0.9, help="周期盒最小边距 nm (默认 0.9)")
+    p_mmd.add_argument("--equil-ps", type=float, default=50.0, help="Stage-1 约束溶质融膜平衡时长 ps (默认 50)")
+    p_mmd.add_argument("--length-ns", type=float, default=0.5, help="Stage-2 无约束 NPT 生产时长 ns (默认 0.5)")
+    p_mmd.add_argument("--n-snapshots", type=int, default=10, help="快照数 (默认 10)")
+    p_mmd.add_argument("--gpu-id", type=int, default=0, help="CUDA 设备索引 (默认 0)")
+    p_mmd.add_argument(
+        "--precision", default="mixed", choices=["single", "mixed", "double"], help="CUDA 精度 (默认 mixed)"
+    )
+    p_mmd.add_argument("--openmm-python", default=None, help="指定含 OpenMM+PDBFixer 的 Python 解释器路径")
+    p_mmd.add_argument("--emit-sbatch", default=None, help="仅生成 Marjorie Slurm .sbatch 脚本路径而不本地运行")
+    p_mmd.add_argument("--partition", default="gpu", help="emit-sbatch 时的 Marjorie 分区 (默认 gpu)")
+    p_mmd.add_argument("--hours", type=float, default=0.5, help="emit-sbatch 时长上限 (小时, 默认 0.5)")
+    p_mmd.add_argument("--job-name", default="membrane_md", help="emit-sbatch 作业名")
+    p_mmd.add_argument("--json", action="store_true", help="输出 JSON 格式")
+
     return parser
 
 
@@ -955,6 +994,62 @@ def _cmd_marjorie(args: argparse.Namespace) -> None:
                 )
 
 
+def _cmd_membrane_md(args: argparse.Namespace) -> None:
+    from druggability import membrane_md
+
+    if args.emit_sbatch:
+        sbatch_txt, est = membrane_md.render_membrane_sbatch(
+            complex_pdb=args.complex,
+            out_dir=args.out_dir,
+            job_name=args.job_name,
+            lipid_type=args.lipid,
+            equil_ps=args.equil_ps,
+            length_ns=args.length_ns,
+            n_snapshots=args.n_snapshots,
+            padding_nm=args.padding_nm,
+            orientation=args.orient,
+            opm_pdb_id=args.opm_pdb_id,
+            ligand_sdf=args.ligand_sdf,
+            partition=args.partition,
+            hours=args.hours,
+        )
+        Path(args.emit_sbatch).write_text(sbatch_txt, encoding="utf-8")
+        if args.json:
+            print(json.dumps({"sbatch_path": args.emit_sbatch, "cost_estimate": est.to_dict()}, indent=2))
+        else:
+            print(f"[membrane-md] wrote {args.emit_sbatch}")
+            print(
+                f"[marjorie] {est.partition} ({est.instance_type}): "
+                f"est <= ${est.estimated_usd_upper:.2f} ({est.gpu_hours} GPUh)"
+            )
+        return
+
+    res = membrane_md.run_membrane_md(
+        complex_pdb=args.complex,
+        lipid_type=args.lipid,
+        orientation=args.orient,
+        opm_pdb_id=args.opm_pdb_id,
+        opm_pdb_path=args.opm_pdb_path,
+        ligand_sdf=args.ligand_sdf,
+        receptor_chain=args.rec_chain,
+        binder_chain=args.binder_chain,
+        padding_nm=args.padding_nm,
+        equil_ps=args.equil_ps,
+        length_ns=args.length_ns,
+        n_snapshots=args.n_snapshots,
+        gpu_id=args.gpu_id,
+        precision=args.precision,
+        out_dir=args.out_dir,
+        openmm_python=args.openmm_python,
+    )
+    if args.json:
+        print(json.dumps(res.to_dict(), ensure_ascii=False, indent=2))
+    else:
+        print(res.summary_markdown())
+    if not res.ok:
+        sys.exit(1)
+
+
 def main() -> None:
     parser = _setup_parser()
     args = parser.parse_args()
@@ -971,6 +1066,7 @@ def main() -> None:
         "peptide": _cmd_peptide,
         "interface-variants": _cmd_interface_variants,
         "marjorie": _cmd_marjorie,
+        "membrane-md": _cmd_membrane_md,
     }
     fn = dispatch.get(args.command)
     if fn:

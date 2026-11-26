@@ -46,6 +46,14 @@ from . import search
 from . import report
 from . import interface_variants
 from . import marjorie
+from . import membrane_md
+from .membrane_md import (
+    MembraneMDResult,
+    OrientationSummary,
+    orient_pdb_in_membrane,
+    render_membrane_sbatch,
+    run_membrane_md,
+)
 
 logger = logging.getLogger(__name__)
 
