@@ -1,0 +1,206 @@
+[
+  {
+    "gene": "SORT1",
+    "role": "Positive Control (Anchor, NTIS1 pocket)",
+    "pdb_id": "4N7E",
+    "resolution": 2.7,
+    "title": "Crystal structure of the Vps10p domain of human sortilin/NTS3 in complex with AF38469",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/4N7E.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "2JQ",
+        "chain_id": "A",
+        "resno": 807,
+        "name": "2-[(6-methylpyridin-2-yl)carbamoyl]-5-(trifluoromethyl)benzoic acid"
+      }
+    ]
+  },
+  {
+    "gene": "PYGL",
+    "role": "ChEMBL substruct neighbor (Tc=0.307, IC50 25 nM)",
+    "pdb_id": "2ATI",
+    "resolution": 1.9,
+    "title": "Glycogen Phosphorylase Inhibitors",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/2ATI.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "GLC",
+        "chain_id": "A",
+        "resno": 847,
+        "name": "alpha-D-glucopyranose"
+      },
+      {
+        "chem_comp_id": "GLC",
+        "chain_id": "B",
+        "resno": 847,
+        "name": "alpha-D-glucopyranose"
+      },
+      {
+        "chem_comp_id": "IHU",
+        "chain_id": "A",
+        "resno": 848,
+        "name": "N-(2-CHLORO-4-FLUOROBENZOYL)-N'-(5-HYDROXY-2-METHOXYPHENYL)UREA"
+      },
+      {
+        "chem_comp_id": "IHU",
+        "chain_id": "B",
+        "resno": 848,
+        "name": "N-(2-CHLORO-4-FLUOROBENZOYL)-N'-(5-HYDROXY-2-METHOXYPHENYL)UREA"
+      },
+      {
+        "chem_comp_id": "PLP",
+        "chain_id": "A",
+        "resno": 1001,
+        "name": "PYRIDOXAL-5'-PHOSPHATE"
+      },
+      {
+        "chem_comp_id": "PLP",
+        "chain_id": "B",
+        "resno": 1001,
+        "name": "PYRIDOXAL-5'-PHOSPHATE"
+      }
+    ]
+  },
+  {
+    "gene": "PRMT5",
+    "role": "ChEMBL isochroman neighbor (Tc=0.342, IC50 230 nM)",
+    "pdb_id": "4X61",
+    "resolution": 2.85,
+    "title": "Crystal structure of PRMT5:MEP50 with EPZ015666 and SAM",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/4X61.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "SAM",
+        "chain_id": "A",
+        "resno": 701,
+        "name": "S-ADENOSYLMETHIONINE"
+      },
+      {
+        "chem_comp_id": "3XV",
+        "chain_id": "A",
+        "resno": 702,
+        "name": "N-[(2S)-3-(3,4-dihydroisoquinolin-2(1H)-yl)-2-hydroxypropyl]-6-(oxetan-3-ylamino)pyrimidine-4-carboxamide"
+      }
+    ]
+  },
+  {
+    "gene": "PIR",
+    "role": "ChEMBL isochroman neighbor (Tc=0.299, Kd 27 nM)",
+    "pdb_id": "5JCT",
+    "resolution": 1.73,
+    "title": "Crystal Structure of Human Pirin in complex with a Chemical Probe pyrrolidine 24",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/5JCT.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "6JQ",
+        "chain_id": "A",
+        "resno": 305,
+        "name": "N-{5-[(2,3-dihydro-1,4-benzodioxine-6-carbonyl)amino]-2-methylphenyl}-2-[3-(pyrrolidin-1-yl)propyl]quinoline-6-carboxamide"
+      }
+    ]
+  },
+  {
+    "gene": "MGLL",
+    "role": "ChEMBL isochroman neighbor (Tc=0.271, pChEMBL 7.11)",
+    "pdb_id": "5ZUN",
+    "resolution": 1.35,
+    "title": "Crystal structure of human monoacylglycerol lipase in complex with compound 3l",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/5ZUN.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "9JX",
+        "chain_id": "A",
+        "resno": 401,
+        "name": "(4R)-1-(2'-chloro[1,1'-biphenyl]-3-yl)-4-[4-(1,3-thiazole-2-carbonyl)piperazin-1-yl]pyrrolidin-2-one"
+      },
+      {
+        "chem_comp_id": "PG4",
+        "chain_id": "A",
+        "resno": 402,
+        "name": "TETRAETHYLENE GLYCOL"
+      }
+    ]
+  },
+  {
+    "gene": "KLKB1",
+    "role": "ChEMBL isochroman neighbor (Tc=0.295, pChEMBL 6.26)",
+    "pdb_id": "5TJX",
+    "resolution": 1.408,
+    "title": "Structure of human plasma kallikrein",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/5TJX.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "GBT",
+        "chain_id": "A",
+        "resno": 701,
+        "name": "(8E)-3-amino-1-methyl-15-[(1H-pyrazol-1-yl)methyl]-7,10,11,12,24,25-hexahydro-6H,18H,23H-19,22-(metheno)pyrido[4,3-j][1,9,13,17,18]benzodioxatriazacyclohenicosin-23-one"
+      }
+    ]
+  },
+  {
+    "gene": "KHK",
+    "role": "PubChem/BindingDB misannotation audit (AID 2202295)",
+    "pdb_id": "6W0Z",
+    "resolution": 2.3,
+    "title": "Structure of KHK in complex with compound 8 (2-[(1~{S},5~{R})-3-[2-[(2~{S})-2-methylazetidin-1-yl]-6-(trifluoromethyl)pyrimidin-4-yl]-3-azabicyclo[3.1.0]hexan-6-yl]ethanoic acid)",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/6W0Z.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "S6D",
+        "chain_id": "A",
+        "resno": 301,
+        "name": "2-[(1~{S},5~{R})-3-[2-[(2~{S})-2-methylazetidin-1-yl]-6-(trifluoromethyl)pyrimidin-4-yl]-3-azabicyclo[3.1.0]hexan-6-yl]ethanoic acid"
+      },
+      {
+        "chem_comp_id": "S6D",
+        "chain_id": "B",
+        "resno": 301,
+        "name": "2-[(1~{S},5~{R})-3-[2-[(2~{S})-2-methylazetidin-1-yl]-6-(trifluoromethyl)pyrimidin-4-yl]-3-azabicyclo[3.1.0]hexan-6-yl]ethanoic acid"
+      }
+    ]
+  },
+  {
+    "gene": "NTSR1",
+    "role": "Catalog class control (SafetyScreen87 negative)",
+    "pdb_id": "4XEE",
+    "resolution": 2.9,
+    "title": "Structure of active-like neurotensin receptor",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/4XEE.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "1PE",
+        "chain_id": "A",
+        "resno": 1201,
+        "name": "PENTAETHYLENE GLYCOL"
+      },
+      {
+        "chem_comp_id": "1PE",
+        "chain_id": "A",
+        "resno": 1202,
+        "name": "PENTAETHYLENE GLYCOL"
+      },
+      {
+        "chem_comp_id": "FLC",
+        "chain_id": "A",
+        "resno": 1204,
+        "name": "CITRATE ANION"
+      }
+    ]
+  },
+  {
+    "gene": "EGFR",
+    "role": "TargetMol catalog noise audit",
+    "pdb_id": "4HJO",
+    "resolution": 2.75,
+    "title": "Crystal structure of the inactive EGFR tyrosine kinase domain with erlotinib",
+    "pdb_path": "/das/user/QYJI/druggability/VES001_assessment/data/pdbs/4HJO.pdb",
+    "ligands": [
+      {
+        "chem_comp_id": "AQ4",
+        "chain_id": "A",
+        "resno": 1001,
+        "name": "[6,7-BIS(2-METHOXY-ETHOXY)QUINAZOLINE-4-YL]-(3-ETHYNYLPHENYL)AMINE"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+# Large downloadable / regenerable structural & literature artifacts
+data/pdbs/
+data/docking/
+data/*.pdf
+data/*.xlsx
+__pycache__/
+*.pyc

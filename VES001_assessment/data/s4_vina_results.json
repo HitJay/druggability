@@ -1,0 +1,199 @@
+[
+  {
+    "gene": "SORT1",
+    "pdb_id": "4N7E",
+    "native_ligand": "2JQ",
+    "role": "Positive Control (Anchor, NTIS1)",
+    "box_center": [
+      -32.506,
+      38.636,
+      14.781
+    ],
+    "box_size": 22,
+    "native_redock_score_kcal": -9.11,
+    "native_redock_centroid_shift_A": 0.12,
+    "gate_pass": true,
+    "ves001_scores_3runs_kcal": [
+      -7.92,
+      -8.03,
+      -7.92
+    ],
+    "ves001_mean_score_kcal": -7.96,
+    "ves001_sd_kcal": 0.06,
+    "delta_ves001_minus_native_kcal": 1.15,
+    "ves001_centroid_to_native_A": 1.72,
+    "sort1_arg292_contact": {
+      "min_dist_A": 3.09,
+      "receptor_atom": "ARG292:NH2",
+      "ligand_atom": "OXT"
+    }
+  },
+  {
+    "gene": "PYGL",
+    "pdb_id": "2ATI",
+    "native_ligand": "IHU",
+    "role": "ChEMBL substruct neighbor (Tc=0.307, 25 nM)",
+    "box_center": [
+      19.634,
+      87.08,
+      105.659
+    ],
+    "box_size": 24,
+    "native_redock_score_kcal": -9.17,
+    "native_redock_centroid_shift_A": 4.48,
+    "gate_pass": false,
+    "ves001_scores_3runs_kcal": [
+      -8.1,
+      -8.13,
+      -8.04
+    ],
+    "ves001_mean_score_kcal": -8.09,
+    "ves001_sd_kcal": 0.05,
+    "delta_ves001_minus_native_kcal": 1.08,
+    "ves001_centroid_to_native_A": 2.67
+  },
+  {
+    "gene": "PRMT5",
+    "pdb_id": "4X61",
+    "native_ligand": "3XV",
+    "role": "ChEMBL isochroman neighbor (Tc=0.342, 230 nM)",
+    "box_center": [
+      22.881,
+      -47.593,
+      -10.039
+    ],
+    "box_size": 22,
+    "native_redock_score_kcal": -10.67,
+    "native_redock_centroid_shift_A": 0.2,
+    "gate_pass": true,
+    "ves001_scores_3runs_kcal": [
+      -8.6,
+      -8.62,
+      -8.58
+    ],
+    "ves001_mean_score_kcal": -8.6,
+    "ves001_sd_kcal": 0.02,
+    "delta_ves001_minus_native_kcal": 2.07,
+    "ves001_centroid_to_native_A": 1.87
+  },
+  {
+    "gene": "PIR",
+    "pdb_id": "5JCT",
+    "native_ligand": "6JQ",
+    "role": "ChEMBL isochroman neighbor (Tc=0.299, 27 nM)",
+    "box_center": [
+      58.369,
+      83.099,
+      6.996
+    ],
+    "box_size": 22,
+    "native_redock_score_kcal": -12.63,
+    "native_redock_centroid_shift_A": 1.09,
+    "gate_pass": true,
+    "ves001_scores_3runs_kcal": [
+      -8.52,
+      -8.59,
+      -8.54
+    ],
+    "ves001_mean_score_kcal": -8.55,
+    "ves001_sd_kcal": 0.04,
+    "delta_ves001_minus_native_kcal": 4.08,
+    "ves001_centroid_to_native_A": 1.93
+  },
+  {
+    "gene": "MGLL",
+    "pdb_id": "5ZUN",
+    "native_ligand": "9JX",
+    "role": "ChEMBL isochroman neighbor (Tc=0.271, 78 nM)",
+    "box_center": [
+      -13.072,
+      20.874,
+      -9.621
+    ],
+    "box_size": 22,
+    "native_redock_score_kcal": -13.4,
+    "native_redock_centroid_shift_A": 0.14,
+    "gate_pass": true,
+    "ves001_scores_3runs_kcal": [
+      -9.69,
+      -9.7,
+      -9.62
+    ],
+    "ves001_mean_score_kcal": -9.67,
+    "ves001_sd_kcal": 0.04,
+    "delta_ves001_minus_native_kcal": 3.73,
+    "ves001_centroid_to_native_A": 1.83
+  },
+  {
+    "gene": "KLKB1",
+    "pdb_id": "5TJX",
+    "native_ligand": "GBT",
+    "role": "ChEMBL isochroman neighbor (Tc=0.295, 550 nM)",
+    "box_center": [
+      -11.386,
+      -2.285,
+      -15.902
+    ],
+    "box_size": 22,
+    "native_redock_score_kcal": -8.54,
+    "native_redock_centroid_shift_A": 3.31,
+    "gate_pass": false,
+    "ves001_scores_3runs_kcal": [
+      -7.3,
+      -7.29,
+      -7.28
+    ],
+    "ves001_mean_score_kcal": -7.29,
+    "ves001_sd_kcal": 0.01,
+    "delta_ves001_minus_native_kcal": 1.25,
+    "ves001_centroid_to_native_A": 2.73
+  },
+  {
+    "gene": "KHK",
+    "pdb_id": "6W0Z",
+    "native_ligand": "S6D",
+    "role": "PubChem/BindingDB misannotation audit",
+    "box_center": [
+      -4.397,
+      0.562,
+      19.11
+    ],
+    "box_size": 22,
+    "native_redock_score_kcal": -9.51,
+    "native_redock_centroid_shift_A": 0.09,
+    "gate_pass": true,
+    "ves001_scores_3runs_kcal": [
+      -7.76,
+      -7.76,
+      -7.85
+    ],
+    "ves001_mean_score_kcal": -7.79,
+    "ves001_sd_kcal": 0.05,
+    "delta_ves001_minus_native_kcal": 1.72,
+    "ves001_centroid_to_native_A": 4.01
+  },
+  {
+    "gene": "EGFR",
+    "pdb_id": "4HJO",
+    "native_ligand": "AQ4",
+    "role": "TargetMol catalog noise audit",
+    "box_center": [
+      24.77,
+      9.194,
+      -0.003
+    ],
+    "box_size": 22,
+    "native_redock_score_kcal": -7.91,
+    "native_redock_centroid_shift_A": 5.03,
+    "gate_pass": false,
+    "ves001_scores_3runs_kcal": [
+      -8.24,
+      -8.35,
+      -8.3
+    ],
+    "ves001_mean_score_kcal": -8.3,
+    "ves001_sd_kcal": 0.06,
+    "delta_ves001_minus_native_kcal": -0.39,
+    "ves001_centroid_to_native_A": 4.54
+  }
+]

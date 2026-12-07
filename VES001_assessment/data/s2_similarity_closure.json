@@ -1,0 +1,4115 @@
+{
+  "query_freebase_smiles": "CC(C)(C)CC[C@H](NCc1ccc2c(c1)COCC2)C(=O)O",
+  "pubchem_80_active_neighbors": [
+    {
+      "cid": 4802847,
+      "smiles": "CC1=C(C=C(C=C1)C(=O)OCC(=O)NC(C)C2=CC=CC=C2)C",
+      "inchikey": "BKHGRJJMLFTCQM-UHFFFAOYSA-N",
+      "iupac": "[2-oxo-2-(1-phenylethylamino)ethyl] 3,4-dimethylbenzoate",
+      "rdkit_ecfp4_tanimoto": 0.1622,
+      "active_assays": [
+        {
+          "aid": "492956",
+          "outcome": "Active",
+          "protein_acc": "NP_000428",
+          "gene_id": "5051",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "PAFAH2",
+            "description": "platelet activating factor acetylhydrolase 2",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "493030",
+          "outcome": "Active",
+          "protein_acc": "NP_000428",
+          "gene_id": "5051",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "PAFAH2",
+            "description": "platelet activating factor acetylhydrolase 2",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 10045010,
+      "smiles": "CC1=CC(=CC(=C1)COC(=O)C(CC2=CC=CC3=CC=CC=C32)NC(=O)C)C",
+      "inchikey": "JVGLPNAFXMQTND-QHCPKHFHSA-N",
+      "iupac": "(3,5-dimethylphenyl)methyl (2S)-2-acetamido-3-naphthalen-1-ylpropanoate",
+      "rdkit_ecfp4_tanimoto": 0.1818,
+      "active_assays": [
+        {
+          "aid": "145784",
+          "outcome": "Active",
+          "protein_acc": "P25103",
+          "gene_id": "6869",
+          "activity_uM": "0.153",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "TACR1",
+            "description": "tachykinin receptor 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 10429546,
+      "smiles": "CC1=CC(=CC(=C1)COC(=O)C(CC2=CC3=CC=CC=C3C=C2)NC(=O)C)C",
+      "inchikey": "YJJKIQVHZFHYRR-QHCPKHFHSA-N",
+      "iupac": "(3,5-dimethylphenyl)methyl (2S)-2-acetamido-3-naphthalen-2-ylpropanoate",
+      "rdkit_ecfp4_tanimoto": 0.1867,
+      "active_assays": [
+        {
+          "aid": "145784",
+          "outcome": "Active",
+          "protein_acc": "P25103",
+          "gene_id": "6869",
+          "activity_uM": "0.138",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "TACR1",
+            "description": "tachykinin receptor 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 2998411,
+      "smiles": "CC1=CC(=CC(=C1COC(=O)C2CCC(=O)N2)C)C(C)(C)C",
+      "inchikey": "VYTIXNRCBXDAIV-UHFFFAOYSA-N",
+      "iupac": "(4-tert-butyl-2,6-dimethylphenyl)methyl 5-oxopyrrolidine-2-carboxylate",
+      "rdkit_ecfp4_tanimoto": 0.1622,
+      "active_assays": [
+        {
+          "aid": "640",
+          "outcome": "Active",
+          "protein_acc": "NP_036543",
+          "gene_id": "26191",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "PTPN22",
+            "description": "protein tyrosine phosphatase non-receptor type 22",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "640",
+          "outcome": "Active",
+          "protein_acc": "NP_057051",
+          "gene_id": "26191",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "PTPN22",
+            "description": "protein tyrosine phosphatase non-receptor type 22",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "778",
+          "outcome": "Active",
+          "protein_acc": "NP_000760",
+          "gene_id": "1557",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "CYP2C19",
+            "description": "cytochrome P450 family 2 subfamily C member 19",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 10404051,
+      "smiles": "CC1=CC(=CC(=C1)COC(=O)C(CC2=CC=CC=C2)NC(=O)C)C",
+      "inchikey": "WCYPZYJDSHNYJO-IBGZPJMESA-N",
+      "iupac": "(3,5-dimethylphenyl)methyl (2S)-2-acetamido-3-phenylpropanoate",
+      "rdkit_ecfp4_tanimoto": 0.2,
+      "active_assays": [
+        {
+          "aid": "145784",
+          "outcome": "Active",
+          "protein_acc": "P25103",
+          "gene_id": "6869",
+          "activity_uM": "0.433",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "TACR1",
+            "description": "tachykinin receptor 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 44287976,
+      "smiles": "C1C(N(CC2=CC=CC=C21)C(=O)CCC(C(=O)O)NC(=O)OCC3=CC=CC=C3)C(=O)O",
+      "inchikey": "SDJMCKUORUESSF-MOPGFXCFSA-N",
+      "iupac": "(3S)-2-[(4R)-4-carboxy-4-(phenylmethoxycarbonylamino)butanoyl]-3,4-dihydro-1H-isoquinoline-3-carboxylic acid",
+      "rdkit_ecfp4_tanimoto": 0.2436,
+      "active_assays": [
+        {
+          "aid": "37664",
+          "outcome": "Active",
+          "protein_acc": "P12822",
+          "gene_id": "100009274",
+          "activity_uM": "0.014",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "ACE",
+            "description": "angiotensin I converting enzyme",
+            "organism": "Oryctolagus cuniculus"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 44344631,
+      "smiles": "CC1=C(C=CC(=C1)CCCC(CC(=O)O)C(=O)NC(C(=O)NC(C2=CC=CC=C2)OC)C(C)(C)C)C3=CC=CC=C3",
+      "inchikey": "FOOIUOKCYUZPDW-YCLCTBJKSA-N",
+      "iupac": "(3R)-3-[[(2S)-1-[[(R)-methoxy(phenyl)methyl]amino]-3,3-dimethyl-1-oxobutan-2-yl]carbamoyl]-6-(3-methyl-4-phenylphenyl)hexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.2069,
+      "active_assays": [
+        {
+          "aid": "107498",
+          "outcome": "Active",
+          "protein_acc": "P08254",
+          "gene_id": "",
+          "activity_uM": "0.023",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory"
+        },
+        {
+          "aid": "109252",
+          "outcome": "Active",
+          "protein_acc": "P45452",
+          "gene_id": "",
+          "activity_uM": "2.3",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory"
+        }
+      ]
+    },
+    {
+      "cid": 145950511,
+      "smiles": "CCOC(=O)CC1CC2=CC=CC=C2C3(O1)CCC(CC3)NCC4=C(C=C(C=C4)C)C",
+      "inchikey": "JRRTZJFVPFHUFV-IDZWTHILSA-N",
+      "iupac": "ethyl 2-[(3S)-4'-[(2,4-dimethylphenyl)methylamino]spiro[3,4-dihydroisochromene-1,1'-cyclohexane]-3-yl]acetate",
+      "rdkit_ecfp4_tanimoto": 0.1977,
+      "active_assays": [
+        {
+          "aid": "1363622",
+          "outcome": "Active",
+          "protein_acc": "Q5U3Y7",
+          "gene_id": "303330",
+          "activity_uM": "0.231",
+          "assay_name": "Ki",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "Tmem97",
+            "description": "transmembrane protein 97",
+            "organism": "Rattus norvegicus"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 145971713,
+      "smiles": "CCOC(=O)CC1CC2=CC=CC=C2C3(O1)CCC(CC3)NCC4=C(C=C(C=C4)C)C",
+      "inchikey": "JRRTZJFVPFHUFV-BPLQSXGDSA-N",
+      "iupac": "ethyl 2-[(3R)-4'-[(2,4-dimethylphenyl)methylamino]spiro[3,4-dihydroisochromene-1,1'-cyclohexane]-3-yl]acetate",
+      "rdkit_ecfp4_tanimoto": 0.1977,
+      "active_assays": [
+        {
+          "aid": "1363621",
+          "outcome": "Active",
+          "protein_acc": "Q60492",
+          "gene_id": "100135589",
+          "activity_uM": "0.547",
+          "assay_name": "Ki",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "Sigmar1",
+            "description": "sigma receptor chaperone 1",
+            "organism": "Cavia porcellus"
+          }
+        },
+        {
+          "aid": "1363622",
+          "outcome": "Active",
+          "protein_acc": "Q5U3Y7",
+          "gene_id": "303330",
+          "activity_uM": "0.159",
+          "assay_name": "Ki",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "Tmem97",
+            "description": "transmembrane protein 97",
+            "organism": "Rattus norvegicus"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 6603637,
+      "smiles": "CCOC(=O)C1CC2=CC=CC=C2CN1.Cl",
+      "inchikey": "GKLWWGAFDIKVQY-UHFFFAOYSA-N",
+      "iupac": "ethyl 1,2,3,4-tetrahydroisoquinoline-3-carboxylate;hydrochloride",
+      "rdkit_ecfp4_tanimoto": 0.1594,
+      "active_assays": [
+        {
+          "aid": "633",
+          "outcome": "Active",
+          "protein_acc": "NP_001428",
+          "gene_id": "2100",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "ESR2",
+            "description": "estrogen receptor 2",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "1481",
+          "outcome": "Active",
+          "protein_acc": "AAI21795",
+          "gene_id": "7415",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "VCP",
+            "description": "valosin containing protein",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "652054",
+          "outcome": "Active",
+          "protein_acc": "NP_387512",
+          "gene_id": "1814",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Screening",
+          "gene_info": {
+            "symbol": "DRD3",
+            "description": "dopamine receptor D3",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 10656920,
+      "smiles": "COC(=O)C1=CC2=C(CCNC2)C=C1",
+      "inchikey": "BTRHEGJEBOGNAU-UHFFFAOYSA-N",
+      "iupac": "methyl 1,2,3,4-tetrahydroisoquinoline-7-carboxylate",
+      "rdkit_ecfp4_tanimoto": 0.2381,
+      "active_assays": [
+        {
+          "aid": "37384",
+          "outcome": "Active",
+          "protein_acc": "P19328",
+          "gene_id": "24174",
+          "activity_uM": "4.6",
+          "assay_name": "Ki",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "Adra2b",
+            "description": "adrenoceptor alpha 2B",
+            "organism": "Rattus norvegicus"
+          }
+        },
+        {
+          "aid": "37384",
+          "outcome": "Active",
+          "protein_acc": "P22086",
+          "gene_id": "24175",
+          "activity_uM": "4.6",
+          "assay_name": "Ki",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "Adra2c",
+            "description": "adrenoceptor alpha 2C",
+            "organism": "Rattus norvegicus"
+          }
+        },
+        {
+          "aid": "37384",
+          "outcome": "Active",
+          "protein_acc": "P22909",
+          "gene_id": "25083",
+          "activity_uM": "4.6",
+          "assay_name": "Ki",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "Adra2a",
+            "description": "adrenoceptor alpha 2A",
+            "organism": "Rattus norvegicus"
+          }
+        },
+        {
+          "aid": "155143",
+          "outcome": "Active",
+          "protein_acc": "P10938",
+          "gene_id": "281413",
+          "activity_uM": "6.7",
+          "assay_name": "Ki",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "PNMT",
+            "description": "phenylethanolamine N-methyltransferase",
+            "organism": "Bos taurus"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 71453982,
+      "smiles": "CCCCC1=CC=C(C=C1)COC(=O)NC(CCCCNC(=O)C=C)C(=O)O",
+      "inchikey": "YUKCCHCQFUETDD-SFHVURJKSA-N",
+      "iupac": "(2S)-2-[(4-butylphenyl)methoxycarbonylamino]-6-(prop-2-enoylamino)hexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.2152,
+      "active_assays": [
+        {
+          "aid": "712442",
+          "outcome": "Active",
+          "protein_acc": "P21980",
+          "gene_id": "7052",
+          "activity_uM": "5.9",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "TGM2",
+            "description": "transglutaminase 2",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 71453983,
+      "smiles": "C=CC(=O)NCCCCC(C(=O)O)NC(=O)OCC1=CC2=CC=CC=C2C=C1",
+      "inchikey": "LJXMUWHMGUIHQQ-SFHVURJKSA-N",
+      "iupac": "(2S)-2-(naphthalen-2-ylmethoxycarbonylamino)-6-(prop-2-enoylamino)hexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.2125,
+      "active_assays": [
+        {
+          "aid": "712442",
+          "outcome": "Active",
+          "protein_acc": "P21980",
+          "gene_id": "7052",
+          "activity_uM": "9.1",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "TGM2",
+            "description": "transglutaminase 2",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 44211323,
+      "smiles": "C1C2=CC=CC=C2C(C(N1)C(=O)OCC3=CC(=CC(=C3)C(F)(F)F)C(F)(F)F)C4=CC=CC=C4",
+      "inchikey": "RTGSORDUMHXWPC-UHFFFAOYSA-N",
+      "iupac": "[3,5-bis(trifluoromethyl)phenyl]methyl 4-phenyl-1,2,3,4-tetrahydroisoquinoline-3-carboxylate",
+      "rdkit_ecfp4_tanimoto": 0.1605,
+      "active_assays": [
+        {
+          "aid": "2063",
+          "outcome": "Active",
+          "protein_acc": "",
+          "gene_id": "",
+          "activity_uM": "",
+          "assay_name": "",
+          "target_name": "Other"
+        }
+      ]
+    },
+    {
+      "cid": 167496359,
+      "smiles": "CC1=C(C(=CC=C1)CNC(CCC(C)(C)C)C(=O)O)C",
+      "inchikey": "CTLVDVZTEYNOMJ-HNNXBMFYSA-N",
+      "iupac": "(2S)-2-[(2,3-dimethylphenyl)methylamino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.4483,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.7",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496379,
+      "smiles": "CC(C)(C)CCC(C(=O)O)NCC1=CC=CC=C1CO",
+      "inchikey": "XYKGNIOTLOGVFQ-AWEZNQCLSA-N",
+      "iupac": "(2S)-2-[[2-(hydroxymethyl)phenyl]methylamino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.4643,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "1.28",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496392,
+      "smiles": "CC(C)(C)CCC(C(=O)O)NCC1=CC=CC2=C1CCCC2",
+      "inchikey": "PLIGCRUVUBGXKE-KRWDZBQOSA-N",
+      "iupac": "(2S)-5,5-dimethyl-2-(5,6,7,8-tetrahydronaphthalen-1-ylmethylamino)hexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.5085,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.36",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496405,
+      "smiles": "CC(C)(C)CCC(C(=O)O)NCC1=CC2=C(C=C1)OCCC2",
+      "inchikey": "ZQCTXGNQICBXLK-HNNXBMFYSA-N",
+      "iupac": "(2S)-2-(3,4-dihydro-2H-chromen-6-ylmethylamino)-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.6607,
+      "active_assays": [
+        {
+          "aid": "2202295",
+          "outcome": "Active",
+          "protein_acc": "P50053",
+          "gene_id": "3795",
+          "activity_uM": "0.279",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "KHK",
+            "description": "ketohexokinase",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "2202295",
+          "outcome": "Active",
+          "protein_acc": "P50053",
+          "gene_id": "3795",
+          "activity_uM": "0.296",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "KHK",
+            "description": "ketohexokinase",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496408,
+      "smiles": "CC(C)(C)CCC(C(=O)O)NCC1=CC2=C(C=C1)C=C(C=C2)OC",
+      "inchikey": "WFKAAVOCZAXDAM-SFHVURJKSA-N",
+      "iupac": "(2S)-2-[(6-methoxynaphthalen-2-yl)methylamino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.5439,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "1.05",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496422,
+      "smiles": "CC1=C(C=CC(=C1)C(C)NC(CCC(C)(C)C)C(=O)O)OC",
+      "inchikey": "DCWLDAMKCGEMML-ZFWWWQNUSA-N",
+      "iupac": "(2S)-2-[[(1S)-1-(4-methoxy-3-methylphenyl)ethyl]amino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.3485,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.28",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "2202265",
+          "outcome": "Active",
+          "protein_acc": "Q99523",
+          "gene_id": "6272",
+          "activity_uM": "0.277",
+          "assay_name": "Kd",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "SORT1",
+            "description": "sortilin 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496440,
+      "smiles": "CC(C)(C)CCC(C(=O)O)NCC1=CC(=CC=C1)CO",
+      "inchikey": "QWTUSZUYXUCPOA-AWEZNQCLSA-N",
+      "iupac": "(2S)-2-[[3-(hydroxymethyl)phenyl]methylamino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.5556,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "1.375",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496460,
+      "smiles": "CC(C)(C)CCC(C(=O)O)NCC1=CC=C(C2=CC=CC=C12)OC",
+      "inchikey": "QDTVHLSQYMQYSE-KRWDZBQOSA-N",
+      "iupac": "(2S)-2-[(4-methoxynaphthalen-1-yl)methylamino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.4127,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.95",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496467,
+      "smiles": "CC1=C(C=C(C=C1)CNC(CCC(C)(C)C)C(=O)O)C",
+      "inchikey": "SZQYDHLJTJKJAK-HNNXBMFYSA-N",
+      "iupac": "(2S)-2-[(3,4-dimethylphenyl)methylamino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.5962,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.74",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "2202265",
+          "outcome": "Active",
+          "protein_acc": "Q99523",
+          "gene_id": "6272",
+          "activity_uM": "0.208",
+          "assay_name": "Kd",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "SORT1",
+            "description": "sortilin 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 167496488,
+      "smiles": "CC1=C(C=CC=C1OC)CNC(CCC(C)(C)C)C(=O)O",
+      "inchikey": "VOLYKHGDHQDEOK-AWEZNQCLSA-N",
+      "iupac": "(2S)-2-[(3-methoxy-2-methylphenyl)methylamino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.4194,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.98",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "2202265",
+          "outcome": "Active",
+          "protein_acc": "Q99523",
+          "gene_id": "6272",
+          "activity_uM": "0.443",
+          "assay_name": "Kd",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "SORT1",
+            "description": "sortilin 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 171573410,
+      "smiles": "CC1=C(C=CC(=C1)C(C)NC(CCC(C)(C)C)C(=O)O)OC",
+      "inchikey": "DCWLDAMKCGEMML-HIFRSBDPSA-N",
+      "iupac": "(2S)-2-[[(1R)-1-(4-methoxy-3-methylphenyl)ethyl]amino]-5,5-dimethylhexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.3485,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.54",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "2202265",
+          "outcome": "Active",
+          "protein_acc": "Q99523",
+          "gene_id": "6272",
+          "activity_uM": "0.407",
+          "assay_name": "Kd",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "SORT1",
+            "description": "sortilin 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    },
+    {
+      "cid": 176870351,
+      "smiles": "CC(C)(C)CCC(C(=O)O)NCC1=CC2=CC=CC=C2C=C1",
+      "inchikey": "XEUKAQHVKZOJBH-KRWDZBQOSA-N",
+      "iupac": "(2S)-5,5-dimethyl-2-(naphthalen-2-ylmethylamino)hexanoic acid",
+      "rdkit_ecfp4_tanimoto": 0.5741,
+      "active_assays": [
+        {
+          "aid": "2202264",
+          "outcome": "Active",
+          "protein_acc": "P30990",
+          "gene_id": "4922",
+          "activity_uM": "0.92",
+          "assay_name": "IC50",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "NTS",
+            "description": "neurotensin",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "2202265",
+          "outcome": "Active",
+          "protein_acc": "Q99523",
+          "gene_id": "6272",
+          "activity_uM": "0.696",
+          "assay_name": "Kd",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "SORT1",
+            "description": "sortilin 1",
+            "organism": "Homo sapiens"
+          }
+        },
+        {
+          "aid": "2202265",
+          "outcome": "Active",
+          "protein_acc": "Q99523",
+          "gene_id": "6272",
+          "activity_uM": "0.787",
+          "assay_name": "Kd",
+          "target_name": "Confirmatory",
+          "gene_info": {
+            "symbol": "SORT1",
+            "description": "sortilin 1",
+            "organism": "Homo sapiens"
+          }
+        }
+      ]
+    }
+  ],
+  "chembl_top30_neighbors": [
+    {
+      "molecule_chembl_id": "CHEMBL5010823",
+      "source": "sim_40",
+      "smiles": "CC(C)[C@H](NCc1ccc2c(c1)CCO2)C(=O)OC(C)(C)C",
+      "tc": 0.4154,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4741088",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "tc": 0.3729,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4751566",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)c[nH]1)C(=O)O",
+      "tc": 0.3492,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5599084",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "Cc1cnccc1NC(=O)c1ccc2c(c1)COCC2",
+      "tc": 0.3433,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5878598",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "CC1(C)C(=O)N(Cc2ccc3c(c2)COCC3)C(=O)N1CC(O)CN1CCc2ccccc2C1",
+      "tc": 0.3418,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6045081",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "O=C1N(Cc2ccc3c(c2)COCC3)CCN1CC(O)CN1CCc2ccccc2C1",
+      "tc": 0.3378,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5077898",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "O=C(NC(c1ccccc1)c1ccc2c(c1)COCC2)c1ccc(C(F)(F)F)[nH]c1=O",
+      "tc": 0.3289,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4752312",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1ccc(Oc2ccccc2)nc1)C(=O)O",
+      "tc": 0.3143,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL475639",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1cc(C)c(NC(=O)Nc2cc3ccccc3cc2C(=O)N[C@@H](CCC(C)(C)C)C(=O)O)c(C)c1",
+      "tc": 0.3067,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4063438",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "Cc1ccc2cc(C(=O)Nc3cc(NC(=O)c4ccc5c(c4)COCC5)ccc3C)ccc2n1",
+      "tc": 0.2987,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "tc": 0.2947,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6021331",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "Cn1nc2c(c1-c1cc(F)c(F)c(F)c1)C[C@@H]1CC[C@H]2N1C(=O)c1ccc2c(c1)COCC2",
+      "tc": 0.2706,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "tc": 0.2375,
+      "pref_name": "3R14S-OCHRATOXIN A"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL592694",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "C[C@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "tc": 0.2375,
+      "pref_name": "3S14S-OCHRATOXIN A"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL603156",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "tc": 0.2375,
+      "pref_name": "3R14R-OCHRATOXIN A"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL600271",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "C[C@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "tc": 0.2375,
+      "pref_name": "3S14R-OCHRATOXIN A"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4209418",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "C=CC(C)(C)[C@]1(C[C@H](NC(=O)[C@@H](O)Cc2ccccc2)C(=O)O)C(=O)Nc2c(O)cccc21",
+      "tc": 0.2289,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "tc": 0.2239,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "tc": 0.2239,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "tc": 0.2239,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "tc": 0.2239,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5574034",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1ccc(Oc2cccc(OCCOCCOCCOCCOCCOCCOCCNC(=O)CCC[C@@H]3SC[C@@H]4NC(=O)N[C@@H]43)c2)nc1)C(=O)O",
+      "tc": 0.2202,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4746746",
+      "source": "sub_isochroman_methylamine",
+      "smiles": "COC(=O)N[C@H](C(=O)N1CCC[C@H]1c1ncc(-c2cc(F)c3c(c2)OC(c2ccc4c(c2)COCC4)n2c-3cc3cc(-c4cnc([C@@H]5CCCN5C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]4)ccc32)[nH]1)C(C)C",
+      "tc": 0.2174,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022588",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "NC(CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "tc": 0.2167,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022589",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "N[C@@H](CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "tc": 0.2167,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022590",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "N[C@H](CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "tc": 0.2167,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022999",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "tc": 0.2154,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2023000",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1ccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "tc": 0.2154,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2023001",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1ccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "tc": 0.2154,
+      "pref_name": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325424",
+      "source": "sub_dimethylhexanoic_aa",
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2cccc(O)c2)cc1",
+      "tc": 0.2083,
+      "pref_name": null
+    }
+  ],
+  "chembl_top30_protein_activities": [
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5653",
+      "target_pref_name": "Solute carrier family 22 member 6",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q8VC69"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "6309.57",
+      "standard_units": "nM",
+      "pchembl_value": "5.20"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5653",
+      "target_pref_name": "Solute carrier family 22 member 6",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q8VC69"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "6200.0",
+      "standard_units": "nM",
+      "pchembl_value": "5.21"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5269",
+      "target_pref_name": "Solute carrier family 22 member 20",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q80UJ1"
+      ],
+      "standard_type": "Vmax",
+      "standard_relation": "=",
+      "standard_value": "4.8",
+      "standard_units": "pmol/hr",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5653",
+      "target_pref_name": "Solute carrier family 22 member 6",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q8VC69"
+      ],
+      "standard_type": "Vmax",
+      "standard_relation": "=",
+      "standard_value": "12.0",
+      "standard_units": "pmol/hr",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5269",
+      "target_pref_name": "Solute carrier family 22 member 20",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q80UJ1"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "48977.88",
+      "standard_units": "nM",
+      "pchembl_value": "4.31"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5269",
+      "target_pref_name": "Solute carrier family 22 member 20",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q80UJ1"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "49000.0",
+      "standard_units": "nM",
+      "pchembl_value": "4.31"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL475639",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3067,
+      "smiles": "Cc1cc(C)c(NC(=O)Nc2cc3ccccc3cc2C(=O)N[C@@H](CCC(C)(C)C)C(=O)O)c(C)c1",
+      "target_chembl_id": "CHEMBL2568",
+      "target_pref_name": "Glycogen phosphorylase, liver form",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06737"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "25.0",
+      "standard_units": "nM",
+      "pchembl_value": "7.60"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL475639",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3067,
+      "smiles": "Cc1cc(C)c(NC(=O)Nc2cc3ccccc3cc2C(=O)N[C@@H](CCC(C)(C)C)C(=O)O)c(C)c1",
+      "target_chembl_id": "CHEMBL2568",
+      "target_pref_name": "Glycogen phosphorylase, liver form",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06737"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "311.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.51"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL475639",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3067,
+      "smiles": "Cc1cc(C)c(NC(=O)Nc2cc3ccccc3cc2C(=O)N[C@@H](CCC(C)(C)C)C(=O)O)c(C)c1",
+      "target_chembl_id": "CHEMBL3397",
+      "target_pref_name": "Cytochrome P450 2C9",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P11712"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "450.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.35"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293231",
+      "target_pref_name": "Nuclear receptor ROR-gamma",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "P51450"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "22387.2",
+      "standard_units": "nM",
+      "pchembl_value": "4.65"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL603156",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293231",
+      "target_pref_name": "Nuclear receptor ROR-gamma",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "P51450"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "25118.9",
+      "standard_units": "nM",
+      "pchembl_value": "4.60"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL3577",
+      "target_pref_name": "Aldehyde dehydrogenase 1A1",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P00352"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "31622.8",
+      "standard_units": "nM",
+      "pchembl_value": "4.50"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL603156",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2608",
+      "target_pref_name": "Lysosomal alpha-glucosidase",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10253"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "28183.8",
+      "standard_units": "nM",
+      "pchembl_value": "4.55"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2608",
+      "target_pref_name": "Lysosomal alpha-glucosidase",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10253"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "35481.3",
+      "standard_units": "nM",
+      "pchembl_value": "4.45"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293238",
+      "target_pref_name": "Inositol monophosphatase 1",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "P97697"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "17782.8",
+      "standard_units": "nM",
+      "pchembl_value": "4.75"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293254",
+      "target_pref_name": "Ferritin light chain",
+      "organism": "Equus caballus",
+      "uniprot": [
+        "P02791"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "25118.9",
+      "standard_units": "nM",
+      "pchembl_value": "4.60"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL603156",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293254",
+      "target_pref_name": "Ferritin light chain",
+      "organism": "Equus caballus",
+      "uniprot": [
+        "P02791"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "25118.9",
+      "standard_units": "nM",
+      "pchembl_value": "4.60"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293255",
+      "target_pref_name": "15-hydroxyprostaglandin dehydrogenase [NAD(+)]",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P15428"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "28183.8",
+      "standard_units": "nM",
+      "pchembl_value": "4.55"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL603156",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2524",
+      "target_pref_name": "Alpha-galactosidase A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06280"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "35481.3",
+      "standard_units": "nM",
+      "pchembl_value": "4.45"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2524",
+      "target_pref_name": "Alpha-galactosidase A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06280"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "35481.3",
+      "standard_units": "nM",
+      "pchembl_value": "4.45"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL603156",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293231",
+      "target_pref_name": "Nuclear receptor ROR-gamma",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "P51450"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "35481.3",
+      "standard_units": "nM",
+      "pchembl_value": "4.45"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1293231",
+      "target_pref_name": "Nuclear receptor ROR-gamma",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "P51450"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": "=",
+      "standard_value": "15848.9",
+      "standard_units": "nM",
+      "pchembl_value": "4.80"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2179",
+      "target_pref_name": "Lysosomal acid glucosylceramidase",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P04062"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "31622.8",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL603156",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2179",
+      "target_pref_name": "Lysosomal acid glucosylceramidase",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P04062"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "22387.2",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1744527",
+      "target_pref_name": "L-cysteine:1D-myo-inositol 2-amino-2-deoxy-alpha-D-glucopyranoside ligase",
+      "organism": "Mycobacterium tuberculosis",
+      "uniprot": [
+        "P9WJM9"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "2500000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL206",
+      "target_pref_name": "Estrogen receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03372"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "44668.4",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1871",
+      "target_pref_name": "Androgen receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10275"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "50118.7",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1947",
+      "target_pref_name": "Thyroid hormone receptor beta",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10828"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "4466.8",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2047",
+      "target_pref_name": "Bile acid receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q96RI1"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "1412.5",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2034",
+      "target_pref_name": "Glucocorticoid receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P04150"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "3162.3",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1871",
+      "target_pref_name": "Androgen receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10275"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "12589.3",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1947",
+      "target_pref_name": "Thyroid hormone receptor beta",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10828"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "44668.4",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL3979",
+      "target_pref_name": "Peroxisome proliferator-activated receptor delta",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q03181"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "39810.7",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL235",
+      "target_pref_name": "Peroxisome proliferator-activated receptor gamma",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P37231"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "1995.3",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL206",
+      "target_pref_name": "Estrogen receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03372"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "31622.8",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL3979",
+      "target_pref_name": "Peroxisome proliferator-activated receptor delta",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q03181"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "44668.4",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL235",
+      "target_pref_name": "Peroxisome proliferator-activated receptor gamma",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P37231"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "562.3",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1977",
+      "target_pref_name": "Vitamin D3 receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P11473"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "12589.3",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2047",
+      "target_pref_name": "Bile acid receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q96RI1"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "44668.4",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2034",
+      "target_pref_name": "Glucocorticoid receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P04150"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "891.3",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1977",
+      "target_pref_name": "Vitamin D3 receptor",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P11473"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "44668.4",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1641347",
+      "target_pref_name": "Solute carrier family 22 member 6",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q4U2R8"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "420.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1777665",
+      "target_pref_name": "Solute carrier family 22 member 6",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "O35956"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "570.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073666",
+      "target_pref_name": "Organic anion transporter 3",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "Q9R1U7"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "739.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1641348",
+      "target_pref_name": "Organic anion transporter 3",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q8TCC7"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "750.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1641348",
+      "target_pref_name": "Organic anion transporter 3",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q8TCC7"
+      ],
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073716",
+      "target_pref_name": "Solute carrier family 22 member 7",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q91WU2"
+      ],
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073677",
+      "target_pref_name": "Solute carrier family 22 member 11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q9NSA0"
+      ],
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5748",
+      "target_pref_name": "ATP-binding cassette sub-family C member 2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q92887"
+      ],
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1781859",
+      "target_pref_name": "Solute carrier organic anion transporter family member 1A1",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "P46720"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "16600.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073707",
+      "target_pref_name": "Solute carrier organic anion transporter family member 1A3",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "P70502"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "16600.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073675",
+      "target_pref_name": "Solute carrier family 22 member 19",
+      "organism": "Mus musculus",
+      "uniprot": [
+        "Q8VCA0"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "2000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1777665",
+      "target_pref_name": "Solute carrier family 22 member 6",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "O35956"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "2100.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073677",
+      "target_pref_name": "Solute carrier family 22 member 11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q9NSA0"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "22900.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1781859",
+      "target_pref_name": "Solute carrier organic anion transporter family member 1A1",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "P46720"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "29000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073707",
+      "target_pref_name": "Solute carrier organic anion transporter family member 1A3",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "P70502"
+      ],
+      "standard_type": "Km",
+      "standard_relation": "=",
+      "standard_value": "5600.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5748",
+      "target_pref_name": "ATP-binding cassette sub-family C member 2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q92887"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "58000.0",
+      "standard_units": "nM",
+      "pchembl_value": "4.24"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2073707",
+      "target_pref_name": "Solute carrier organic anion transporter family member 1A3",
+      "organism": "Rattus norvegicus",
+      "uniprot": [
+        "P70502"
+      ],
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL3251",
+      "target_pref_name": "Nuclear factor NF-kappa-B p105 subunit",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P19838"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "44668.4",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL4096",
+      "target_pref_name": "Cellular tumor antigen p53",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P04637"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "891.3",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1075094",
+      "target_pref_name": "Nuclear factor erythroid 2-related factor 2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q16236"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "68589.6",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL2524",
+      "target_pref_name": "Alpha-galactosidase A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06280"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "19952.6",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL4078",
+      "target_pref_name": "Acetylcholinesterase",
+      "organism": "Electrophorus electricus",
+      "uniprot": [
+        "O42275"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "-6.4",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL5763",
+      "target_pref_name": "Cholinesterase",
+      "organism": "Equus caballus",
+      "uniprot": [
+        "P81908"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "8.75",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1075094",
+      "target_pref_name": "Nuclear factor erythroid 2-related factor 2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q16236"
+      ],
+      "standard_type": "Potency",
+      "standard_relation": null,
+      "standard_value": "3437.6",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4063438",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2987,
+      "smiles": "Cc1ccc2cc(C(=O)Nc3cc(NC(=O)c4ccc5c(c4)COCC5)ccc3C)ccc2n1",
+      "target_chembl_id": "CHEMBL2010627",
+      "target_pref_name": "Pirin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O00625"
+      ],
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": "27.0",
+      "standard_units": "nM",
+      "pchembl_value": "7.57"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4063438",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2987,
+      "smiles": "Cc1ccc2cc(C(=O)Nc3cc(NC(=O)c4ccc5c(c4)COCC5)ccc3C)ccc2n1",
+      "target_chembl_id": "CHEMBL2010627",
+      "target_pref_name": "Pirin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O00625"
+      ],
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": "26.92",
+      "standard_units": "nM",
+      "pchembl_value": "7.57"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4063438",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2987,
+      "smiles": "Cc1ccc2cc(C(=O)Nc3cc(NC(=O)c4ccc5c(c4)COCC5)ccc3C)ccc2n1",
+      "target_chembl_id": "CHEMBL5869",
+      "target_pref_name": "Heat shock factor protein 1",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q00613"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "10000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4063438",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2987,
+      "smiles": "Cc1ccc2cc(C(=O)Nc3cc(NC(=O)c4ccc5c(c4)COCC5)ccc3C)ccc2n1",
+      "target_chembl_id": "CHEMBL5869",
+      "target_pref_name": "Heat shock factor protein 1",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q00613"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "10000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4741088",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3729,
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "target_chembl_id": "CHEMBL4680051",
+      "target_pref_name": "Sortilin/Progranulin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99523",
+        "P28799"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "170.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.77"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4751566",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3492,
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)c[nH]1)C(=O)O",
+      "target_chembl_id": "CHEMBL4680051",
+      "target_pref_name": "Sortilin/Progranulin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99523",
+        "P28799"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "90.0",
+      "standard_units": "nM",
+      "pchembl_value": "7.05"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4752312",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3143,
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1ccc(Oc2ccccc2)nc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4680051",
+      "target_pref_name": "Sortilin/Progranulin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99523",
+        "P28799"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "20.0",
+      "standard_units": "nM",
+      "pchembl_value": "7.70"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4741088",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3729,
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "target_chembl_id": "CHEMBL4680051",
+      "target_pref_name": "Sortilin/Progranulin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99523",
+        "P28799"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "650.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.19"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4751566",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3492,
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)c[nH]1)C(=O)O",
+      "target_chembl_id": "CHEMBL4680051",
+      "target_pref_name": "Sortilin/Progranulin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99523",
+        "P28799"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "290.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.54"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4752312",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.3143,
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1ccc(Oc2ccccc2)nc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4680051",
+      "target_pref_name": "Sortilin/Progranulin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99523",
+        "P28799"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "120.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.92"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5599084",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3433,
+      "smiles": "Cc1cnccc1NC(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL4523954",
+      "target_pref_name": "Nonstructural protein 3",
+      "organism": "Zika virus",
+      "uniprot": [
+        "A0A024AXB9"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "0.206",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5599084",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3433,
+      "smiles": "Cc1cnccc1NC(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL4523954",
+      "target_pref_name": "Nonstructural protein 3",
+      "organism": "Zika virus",
+      "uniprot": [
+        "A0A024AXB9"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "0.025",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5599084",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3433,
+      "smiles": "Cc1cnccc1NC(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL4523954",
+      "target_pref_name": "Nonstructural protein 3",
+      "organism": "Zika virus",
+      "uniprot": [
+        "A0A024AXB9"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "-1.895",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5599084",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3433,
+      "smiles": "Cc1cnccc1NC(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL5980",
+      "target_pref_name": "Genome polyprotein",
+      "organism": "dengue virus type 2",
+      "uniprot": [
+        "P29990"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "-1.511",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5599084",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3433,
+      "smiles": "Cc1cnccc1NC(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL5980",
+      "target_pref_name": "Genome polyprotein",
+      "organism": "dengue virus type 2",
+      "uniprot": [
+        "P29990"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "-1.683",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5599084",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3433,
+      "smiles": "Cc1cnccc1NC(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL5980",
+      "target_pref_name": "Genome polyprotein",
+      "organism": "dengue virus type 2",
+      "uniprot": [
+        "P29990"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": "=",
+      "standard_value": "-1.989",
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6045081",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3378,
+      "smiles": "O=C1N(Cc2ccc3c(c2)COCC3)CCN1CC(O)CN1CCc2ccccc2C1",
+      "target_chembl_id": "CHEMBL3137261",
+      "target_pref_name": "PRMT5/MEP50 complex",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O14744",
+        "Q9BQA1"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "270.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.57"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6045081",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3378,
+      "smiles": "O=C1N(Cc2ccc3c(c2)COCC3)CCN1CC(O)CN1CCc2ccccc2C1",
+      "target_chembl_id": "CHEMBL3137261",
+      "target_pref_name": "PRMT5/MEP50 complex",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O14744",
+        "Q9BQA1"
+      ],
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6045081",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3378,
+      "smiles": "O=C1N(Cc2ccc3c(c2)COCC3)CCN1CC(O)CN1CCc2ccccc2C1",
+      "target_chembl_id": "CHEMBL3137261",
+      "target_pref_name": "PRMT5/MEP50 complex",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O14744",
+        "Q9BQA1"
+      ],
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5878598",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3418,
+      "smiles": "CC1(C)C(=O)N(Cc2ccc3c(c2)COCC3)C(=O)N1CC(O)CN1CCc2ccccc2C1",
+      "target_chembl_id": "CHEMBL3137261",
+      "target_pref_name": "PRMT5/MEP50 complex",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O14744",
+        "Q9BQA1"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "230.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.64"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5878598",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3418,
+      "smiles": "CC1(C)C(=O)N(Cc2ccc3c(c2)COCC3)C(=O)N1CC(O)CN1CCc2ccccc2C1",
+      "target_chembl_id": "CHEMBL3137261",
+      "target_pref_name": "PRMT5/MEP50 complex",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O14744",
+        "Q9BQA1"
+      ],
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5878598",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.3418,
+      "smiles": "CC1(C)C(=O)N(Cc2ccc3c(c2)COCC3)C(=O)N1CC(O)CN1CCc2ccccc2C1",
+      "target_chembl_id": "CHEMBL3137261",
+      "target_pref_name": "PRMT5/MEP50 complex",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O14744",
+        "Q9BQA1"
+      ],
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6021331",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2706,
+      "smiles": "Cn1nc2c(c1-c1cc(F)c(F)c(F)c1)C[C@@H]1CC[C@H]2N1C(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL4191",
+      "target_pref_name": "Monoglyceride lipase",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99685"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "76.9",
+      "standard_units": "nM",
+      "pchembl_value": "7.11"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6021331",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2706,
+      "smiles": "Cn1nc2c(c1-c1cc(F)c(F)c(F)c1)C[C@@H]1CC[C@H]2N1C(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL4191",
+      "target_pref_name": "Monoglyceride lipase",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99685"
+      ],
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6021331",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2706,
+      "smiles": "Cn1nc2c(c1-c1cc(F)c(F)c(F)c1)C[C@@H]1CC[C@H]2N1C(=O)c1ccc2c(c1)COCC2",
+      "target_chembl_id": "CHEMBL4191",
+      "target_pref_name": "Monoglyceride lipase",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99685"
+      ],
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2000",
+      "target_pref_name": "Plasma kallikrein",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03952"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": "550.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.26"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2000",
+      "target_pref_name": "Plasma kallikrein",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03952"
+      ],
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2000",
+      "target_pref_name": "Plasma kallikrein",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03952"
+      ],
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2319",
+      "target_pref_name": "Kallikrein-1",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06870"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "40000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2319",
+      "target_pref_name": "Kallikrein-1",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06870"
+      ],
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2319",
+      "target_pref_name": "Kallikrein-1",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P06870"
+      ],
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2820",
+      "target_pref_name": "Coagulation factor XI",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03951"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "40000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2820",
+      "target_pref_name": "Coagulation factor XI",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03951"
+      ],
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL6065407",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2947,
+      "smiles": "COCc1nn(Cc2ccc3c(c2)COCC3)cc1C(=O)NCc1c(-n2cc(C)nn2)ccc(OC)c1F",
+      "target_chembl_id": "CHEMBL2820",
+      "target_pref_name": "Coagulation factor XI",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P03951"
+      ],
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1743126",
+      "target_pref_name": "Multidrug and toxin extrusion protein 1",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q96FL8"
+      ],
+      "standard_type": "FC",
+      "standard_relation": ">",
+      "standard_value": "2.0",
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL589366",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2375,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "target_chembl_id": "CHEMBL1743127",
+      "target_pref_name": "Multidrug and toxin extrusion protein 2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q86VL8"
+      ],
+      "standard_type": "FC",
+      "standard_relation": "<",
+      "standard_value": "2.0",
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022588",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2167,
+      "smiles": "NC(CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "311.6",
+      "standard_units": "nM",
+      "pchembl_value": "6.51"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022589",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2167,
+      "smiles": "N[C@@H](CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "416.5",
+      "standard_units": "nM",
+      "pchembl_value": "6.38"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022590",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2167,
+      "smiles": "N[C@H](CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "173.5",
+      "standard_units": "nM",
+      "pchembl_value": "6.76"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "12.2",
+      "standard_units": "nM",
+      "pchembl_value": "7.91"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "EC50",
+      "standard_relation": "=",
+      "standard_value": "73.0",
+      "standard_units": "nM",
+      "pchembl_value": "7.14"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "11.1",
+      "standard_units": "nM",
+      "pchembl_value": "7.96"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "6.4",
+      "standard_units": "nM",
+      "pchembl_value": "8.19"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022999",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2154,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "7.5",
+      "standard_units": "nM",
+      "pchembl_value": "8.12"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022999",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2154,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "EC50",
+      "standard_relation": "=",
+      "standard_value": "95.0",
+      "standard_units": "nM",
+      "pchembl_value": "7.02"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2023000",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2154,
+      "smiles": "Cc1ccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "16.7",
+      "standard_units": "nM",
+      "pchembl_value": "7.78"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2023001",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2154,
+      "smiles": "Cc1ccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "5.4",
+      "standard_units": "nM",
+      "pchembl_value": "8.27"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022588",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2167,
+      "smiles": "NC(CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "235.4",
+      "standard_units": "nM",
+      "pchembl_value": "6.63"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022589",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2167,
+      "smiles": "N[C@@H](CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "384.4",
+      "standard_units": "nM",
+      "pchembl_value": "6.42"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022590",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2167,
+      "smiles": "N[C@H](CCC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "211.3",
+      "standard_units": "nM",
+      "pchembl_value": "6.67"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "5.1",
+      "standard_units": "nM",
+      "pchembl_value": "8.29"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "12.8",
+      "standard_units": "nM",
+      "pchembl_value": "7.89"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "10.2",
+      "standard_units": "nM",
+      "pchembl_value": "7.99"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022999",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2154,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "9.8",
+      "standard_units": "nM",
+      "pchembl_value": "8.01"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2023000",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2154,
+      "smiles": "Cc1ccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "19.3",
+      "standard_units": "nM",
+      "pchembl_value": "7.71"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2023001",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2154,
+      "smiles": "Cc1ccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "3.4",
+      "standard_units": "nM",
+      "pchembl_value": "8.47"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL5295",
+      "target_pref_name": "Kinesin heavy chain isoform 5A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q12840"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL5295",
+      "target_pref_name": "Kinesin heavy chain isoform 5A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q12840"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL2021751",
+      "target_pref_name": "Kinesin-like protein KIF7",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q2M1P5"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL2021751",
+      "target_pref_name": "Kinesin-like protein KIF7",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q2M1P5"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL2021752",
+      "target_pref_name": "Kinesin-like protein KIF20B",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q96Q89"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL2021752",
+      "target_pref_name": "Kinesin-like protein KIF20B",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q96Q89"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL2021753",
+      "target_pref_name": "Kinesin-like protein KIF20A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O95235"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL2021753",
+      "target_pref_name": "Kinesin-like protein KIF20A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O95235"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL5870",
+      "target_pref_name": "Centromere-associated protein E",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q02224"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL5870",
+      "target_pref_name": "Centromere-associated protein E",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q02224"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL240",
+      "target_pref_name": "Voltage-gated inwardly rectifying potassium channel KCNH2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q12809"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL240",
+      "target_pref_name": "Voltage-gated inwardly rectifying potassium channel KCNH2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q12809"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL3356",
+      "target_pref_name": "Cytochrome P450 1A2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P05177"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL3356",
+      "target_pref_name": "Cytochrome P450 1A2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P05177"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL3397",
+      "target_pref_name": "Cytochrome P450 2C9",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P11712"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL3397",
+      "target_pref_name": "Cytochrome P450 2C9",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P11712"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL3622",
+      "target_pref_name": "Cytochrome P450 2C19",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P33261"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL3622",
+      "target_pref_name": "Cytochrome P450 2C19",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P33261"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL289",
+      "target_pref_name": "Cytochrome P450 2D6",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10635"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL289",
+      "target_pref_name": "Cytochrome P450 2D6",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10635"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022995",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL340",
+      "target_pref_name": "Cytochrome P450 3A4",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P08684"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL340",
+      "target_pref_name": "Cytochrome P450 3A4",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P08684"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "9.9",
+      "standard_units": "nM",
+      "pchembl_value": "8.00"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022996",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CC[C@@H](N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "7.1",
+      "standard_units": "nM",
+      "pchembl_value": "8.15"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL340",
+      "target_pref_name": "Cytochrome P450 3A4",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P08684"
+      ],
+      "standard_type": "INH",
+      "standard_relation": ">",
+      "standard_value": "25.0",
+      "standard_units": "uM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL289",
+      "target_pref_name": "Cytochrome P450 2D6",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P10635"
+      ],
+      "standard_type": "INH",
+      "standard_relation": ">",
+      "standard_value": "25.0",
+      "standard_units": "uM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL3622",
+      "target_pref_name": "Cytochrome P450 2C19",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P33261"
+      ],
+      "standard_type": "INH",
+      "standard_relation": ">",
+      "standard_value": "25.0",
+      "standard_units": "uM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL3397",
+      "target_pref_name": "Cytochrome P450 2C9",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P11712"
+      ],
+      "standard_type": "INH",
+      "standard_relation": ">",
+      "standard_value": "25.0",
+      "standard_units": "uM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL3356",
+      "target_pref_name": "Cytochrome P450 1A2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P05177"
+      ],
+      "standard_type": "INH",
+      "standard_relation": ">",
+      "standard_value": "25.0",
+      "standard_units": "uM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL240",
+      "target_pref_name": "Voltage-gated inwardly rectifying potassium channel KCNH2",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q12809"
+      ],
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": "25000.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2022994",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1cccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)c1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "12.2",
+      "standard_units": "nM",
+      "pchembl_value": "7.91"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "12.4",
+      "standard_units": "nM",
+      "pchembl_value": "7.91"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325424",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2083,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2cccc(O)c2)cc1",
+      "target_chembl_id": "CHEMBL4581",
+      "target_pref_name": "Kinesin-like protein KIF11",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P52732"
+      ],
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "7.8",
+      "standard_units": "nM",
+      "pchembl_value": "8.11"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL2321637",
+      "target_pref_name": "Kinesin-like protein KIF9",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q9HAQ2"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL2021751",
+      "target_pref_name": "Kinesin-like protein KIF7",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q2M1P5"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL5864",
+      "target_pref_name": "Kinesin-1 heavy chain",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "P33176"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL5295",
+      "target_pref_name": "Kinesin heavy chain isoform 5A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q12840"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL6109",
+      "target_pref_name": "Kinesin-like protein KIF3B",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O15066"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL2021753",
+      "target_pref_name": "Kinesin-like protein KIF20A",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "O95235"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2325418",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2239,
+      "smiles": "Cc1ccc(C(CCC(N)C(=O)O)(c2ccccc2)c2ccccc2)cc1C",
+      "target_chembl_id": "CHEMBL2021752",
+      "target_pref_name": "Kinesin-like protein KIF20B",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q96Q89"
+      ],
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4746746",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2174,
+      "smiles": "COC(=O)N[C@H](C(=O)N1CCC[C@H]1c1ncc(-c2cc(F)c3c(c2)OC(c2ccc4c(c2)COCC4)n2c-3cc3cc(-c4cnc([C@@H]5CCCN5C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]4)ccc32)[nH]1)C(C)C",
+      "target_chembl_id": "CHEMBL3307224",
+      "target_pref_name": "Nonstructural protein 5A",
+      "organism": "Hepatitis C virus",
+      "uniprot": [
+        "Q5L478"
+      ],
+      "standard_type": "EC90",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4746746",
+      "source": "sub_isochroman_methylamine",
+      "tc": 0.2174,
+      "smiles": "COC(=O)N[C@H](C(=O)N1CCC[C@H]1c1ncc(-c2cc(F)c3c(c2)OC(c2ccc4c(c2)COCC4)n2c-3cc3cc(-c4cnc([C@@H]5CCCN5C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]4)ccc32)[nH]1)C(C)C",
+      "target_chembl_id": "CHEMBL3307224",
+      "target_pref_name": "Nonstructural protein 5A",
+      "organism": "Hepatitis C virus",
+      "uniprot": [
+        "Q5L478"
+      ],
+      "standard_type": "EC90",
+      "standard_relation": "=",
+      "standard_value": "2.0",
+      "standard_units": "nM",
+      "pchembl_value": null
+    },
+    {
+      "molecule_chembl_id": "CHEMBL5574034",
+      "source": "sub_dimethylhexanoic_aa",
+      "tc": 0.2202,
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1ccc(Oc2cccc(OCCOCCOCCOCCOCCOCCOCCNC(=O)CCC[C@@H]3SC[C@@H]4NC(=O)N[C@@H]43)c2)nc1)C(=O)O",
+      "target_chembl_id": "CHEMBL3091",
+      "target_pref_name": "Sortilin",
+      "organism": "Homo sapiens",
+      "uniprot": [
+        "Q99523"
+      ],
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": "1.0",
+      "standard_units": "nM",
+      "pchembl_value": "9.00"
+    }
+  ],
+  "chembl_sort1_top40_ligands": [
+    {
+      "molecule_chembl_id": "CHEMBL4741088",
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "tc": 0.3729,
+      "best_pchembl": 6.77,
+      "best_val": "IC50 = 170.0 nM",
+      "n_records": 2
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4751566",
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1cc(Cl)c[nH]1)C(=O)O",
+      "tc": 0.3492,
+      "best_pchembl": 7.05,
+      "best_val": "IC50 = 90.0 nM",
+      "n_records": 2
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4752312",
+      "smiles": "CC(C)(C)CC[C@H](NC(=O)c1ccc(Oc2ccccc2)nc1)C(=O)O",
+      "tc": 0.3143,
+      "best_pchembl": 7.7,
+      "best_val": "IC50 = 20.0 nM",
+      "n_records": 2
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4759392",
+      "smiles": "CC(C)(C)C[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "tc": 0.2951,
+      "best_pchembl": 6.46,
+      "best_val": "IC50 = 350.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4763573",
+      "smiles": "CC(C)C[C@H](NC(=O)C(C)(C)Cc1ccc(Cl)cc1)C(=O)O",
+      "tc": 0.2727,
+      "best_pchembl": 5.17,
+      "best_val": "IC50 = 6800.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4751985",
+      "smiles": "CC(C)(C)C[C@H](NC(=O)c1ccc(Oc2ccccc2)nc1)C(=O)O",
+      "tc": 0.25,
+      "best_pchembl": 7.19,
+      "best_val": "IC50 = 65.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4743082",
+      "smiles": "CC(C)C[C@H](NC(=O)C1CN(Cc2cc(Cl)cc(Cl)c2)CCO1)C(=O)O",
+      "tc": 0.2468,
+      "best_pchembl": 4.84,
+      "best_val": "IC50 = 14400.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4750083",
+      "smiles": "CC(C)(C)OC[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "tc": 0.2424,
+      "best_pchembl": 5.82,
+      "best_val": "IC50 = 1500.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4746637",
+      "smiles": "CC(C)(C)CCc1cc(C(=O)O)n(Cc2ccccc2)n1",
+      "tc": 0.2388,
+      "best_pchembl": null,
+      "best_val": null,
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4755654",
+      "smiles": "O=C(N[C@@H](Cc1ccccc1)C(=O)O)c1cc(Cl)cc(Cl)c1",
+      "tc": 0.2308,
+      "best_pchembl": null,
+      "best_val": null,
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4786857",
+      "smiles": "CC(C)C[C@H](NC(=O)c1ccc(Cl)c(Cl)c1)C(=O)O",
+      "tc": 0.2273,
+      "best_pchembl": 5.37,
+      "best_val": "IC50 = 4300.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4757916",
+      "smiles": "CC(C)C[C@H](NC(=O)c1cccc(Cl)c1)C(=O)O",
+      "tc": 0.2239,
+      "best_pchembl": 5.35,
+      "best_val": "IC50 = 4500.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4791318",
+      "smiles": "CC(C)C[C@H](NC(c1cc(Cl)cc(Cl)c1)C(F)(F)F)C(=O)O",
+      "tc": 0.2239,
+      "best_pchembl": 4.97,
+      "best_val": "IC50 = 10800.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4789084",
+      "smiles": "CC(C)C[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "tc": 0.2188,
+      "best_pchembl": 5.57,
+      "best_val": "IC50 = 2700.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL135435",
+      "smiles": "COc1cccc(C(=O)N[C@@H](CC(C)C)C(=O)O)c1",
+      "tc": 0.2174,
+      "best_pchembl": 5.17,
+      "best_val": "IC50 = 6800.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4741342",
+      "smiles": "C=C(C)C[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "tc": 0.2121,
+      "best_pchembl": 4.77,
+      "best_val": "IC50 = 17100.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4758704",
+      "smiles": "O=C(N[C@@H](CC1CC1)C(=O)O)c1cc(Cl)cc(Cl)c1",
+      "tc": 0.2121,
+      "best_pchembl": 4.97,
+      "best_val": "IC50 = 10700.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4792809",
+      "smiles": "CC(C)(C)Cc1cc(C(=O)O)n(Cc2ccccc2)n1",
+      "tc": 0.209,
+      "best_pchembl": 5.18,
+      "best_val": "IC50 = 6600.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4764009",
+      "smiles": "CC(C)C[C@H](NC(=O)c1cnn(C)c1)C(=O)O",
+      "tc": 0.2059,
+      "best_pchembl": 5.28,
+      "best_val": "IC50 = 5300.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4757808",
+      "smiles": "CC(OC(C)(C)C)[C@H](NC(=O)c1cc(Cl)cc(Cl)c1)C(=O)O",
+      "tc": 0.2059,
+      "best_pchembl": null,
+      "best_val": null,
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4757228",
+      "smiles": "O=C(N[C@@H](CC1CCCCC1)C(=O)O)c1cc(Cl)cc(Cl)c1",
+      "tc": 0.2029,
+      "best_pchembl": 5.64,
+      "best_val": "IC50 = 2300.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4745635",
+      "smiles": "O=C(N[C@@H](CC12CC(C1)C2)C(=O)O)c1cc(Cl)cc(Cl)c1",
+      "tc": 0.2029,
+      "best_pchembl": 4.75,
+      "best_val": "IC50 = 18000.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL3930223",
+      "smiles": "CC(C)C[C@H](NC(=O)c1cnc2ccccc2n1)C(=O)O",
+      "tc": 0.1972,
+      "best_pchembl": 5.2,
+      "best_val": "IC50 = 6300.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4748685",
+      "smiles": "CC(C)(C)c1cc(C(=O)O)n(Cc2ccccc2)n1",
+      "tc": 0.194,
+      "best_pchembl": 5.7,
+      "best_val": "IC50 = 2000.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL135997",
+      "smiles": "CC(C)C[C@H](NC(=O)C1CCCC1)C(=O)O",
+      "tc": 0.1905,
+      "best_pchembl": 4.6,
+      "best_val": "IC50 = 25300.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4753027",
+      "smiles": "CC(C)(C)c1cc(C(=O)O)n(CCc2ccccc2)n1",
+      "tc": 0.1884,
+      "best_pchembl": 5.28,
+      "best_val": "IC50 = 5300.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4791749",
+      "smiles": "CC(C)(C)c1cc(C(=O)O)n(Cc2nnc(-c3ccccc3)o2)n1",
+      "tc": 0.1842,
+      "best_pchembl": 6.31,
+      "best_val": "IC50 = 490.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4777461",
+      "smiles": "CC(C)(C)c1cc(C(=O)O)n(Cc2ccc(Oc3ccccc3)nc2)n1",
+      "tc": 0.1772,
+      "best_pchembl": 5.68,
+      "best_val": "IC50 = 2100.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4752096",
+      "smiles": "CC(C)c1cc(C(=O)O)n(CCc2ccccc2)n1",
+      "tc": 0.1765,
+      "best_pchembl": null,
+      "best_val": null,
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4799607",
+      "smiles": "CC(C)(C)CC(NC(=O)c1cc(Cl)cc(Cl)c1)c1nn[nH]n1",
+      "tc": 0.1733,
+      "best_pchembl": 5.16,
+      "best_val": "IC50 = 6900.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4789976",
+      "smiles": "CC(C)(C)c1cc(C(=O)O)n(Cc2ccc(-n3cccn3)nc2)n1",
+      "tc": 0.1728,
+      "best_pchembl": 5.52,
+      "best_val": "IC50 = 3000.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4781044",
+      "smiles": "CC(C)(C)c1cc(C(=O)O)n(Cc2cc(Cl)cc(Cl)c2)n1",
+      "tc": 0.1714,
+      "best_pchembl": 5.68,
+      "best_val": "IC50 = 2100.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL4743518",
+      "smiles": "CC(C)(C)c1cc(C(=O)O)n(-c2ccccc2)n1",
+      "tc": 0.1667,
+      "best_pchembl": 5.11,
+      "best_val": "IC50 = 7800.0 nM",
+      "n_records": 1
+    },
+    {
+      "molecule_chembl_id": "CHEMBL1359408",
+      "smiles": "Cn1nc(C(C)(C)C)cc1C(=O)O",
+      "tc": 0.1613,
+      "best_pchembl": 5.08,
+      "best_val": "IC50 = 8300.0 nM",
+      "n_records": 1
+    }
+  ],
+  "chembl_sort1_analog_offtargets": []
+}
