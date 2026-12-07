@@ -1,0 +1,5 @@
+# Large regenerable Boltz-2 prediction outputs
+boltz_outputs/
+boltz_outputs_focused/
+__pycache__/
+*.pyc

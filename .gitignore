@@ -170,3 +170,6 @@ TSPO_assessment/data/novelq7_p4_re*.json
 
 # docking control mol2 re-docks (regenerable from run scripts)
 TSPO_assessment/output/docking/*.mol2
+
+# Rendered slide binary outputs (regenerable from scripts/build_i3s_slide11_standalone.py)
+reports/i3s_slide11_v22/
